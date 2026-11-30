@@ -1,4 +1,4 @@
-from collections import defaultdict
+from collections import defaultdict, Counter
 
 
 #beginning
@@ -70,3 +70,37 @@ dd_dict["Joel"]["City"] = "Seattle"
 print(dd_dict)
 dd_dict["Tim"]["City"] = "New York", "TOKYO"
 print(dd_dict)
+
+
+c = Counter([0, 1, 2, 0])
+print(c)
+
+x = 9
+parity = "even" if x % 2 == 0 else "odd"
+print(parity)
+
+
+#list comprehensions
+
+even_numbers = [x for x in range(5) if x % 2 == 0]
+print(even_numbers)
+
+squares = [x * x for x in range(5)]
+print(squares)
+
+square_dict = {x: x * x for x in range(5)}
+print(square_dict)
+
+
+
+list1 = ['a', 'b', 'c']
+list2 = [1, 2, 3]
+pairs = [pair for pair in zip(list1, list2)]
+print(pairs)
+
+
+pare = [('a', 1), ('b', 2), ('c', 3)]
+letters, numbers = zip(*pare)
+
+print(letters)
+print(numbers)
