@@ -1,3 +1,4 @@
 environment.yml
 .conda
 .env
+.ipynb_checkpoints/
